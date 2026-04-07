@@ -1,4 +1,4 @@
-package Arrays_And_Strings;
+package Strings.Easy;
 
 /**
  * Given two strings needle and haystack, return the index of the first

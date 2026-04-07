@@ -1,4 +1,4 @@
-package Arrays_And_Strings;
+package TwoPointer;
 
 /**
  * Given an integer array nums sorted in non-decreasing order,
@@ -35,7 +35,12 @@ public class RemoveDupEleSortedArray {
 
         int[] nums1 = {1, 2, 3, 4, 4};
         int uniqueNum = removeDuplicates(nums1);
-        System.out.println(uniqueNum);
+
+        for (int i = 0; i < uniqueNum; i++) {
+            System.out.print(nums1[i] + " ");
+        }
+
+        //System.out.println(uniqueNum);
     }
 
     public static int removeDuplicates(int[] nums) {

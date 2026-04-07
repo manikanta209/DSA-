@@ -1,4 +1,4 @@
-package Arrays_And_Strings;
+package TwoPointer.Easy;
 
 /**
  * Given an integer array nums and an integer val, remove all occurrences of val
@@ -33,7 +33,7 @@ package Arrays_And_Strings;
 
 public class RemoveElement {
     public static void main(String[] args) {
-        int[] nums = {1, 2, 3, 4, 5};
+        int[] nums = {1, 2, 3, 3, 5};
         int k = 3;
         removeElement(nums, k);
     }

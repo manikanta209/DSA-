@@ -1,4 +1,4 @@
-package Arrays_And_Strings;
+package Arrays.Easy;
 
 /**
  * You are given an array prices where prices[i] represents the price of a stock on day i.

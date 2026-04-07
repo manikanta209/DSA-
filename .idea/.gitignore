@@ -1,8 +1,20 @@
 # Default ignored files
 /shelf/
 /workspace.xml
+
+# Ignore entire .idea folder except files you explicitly whitelist
+.idea/
+!.idea/codeStyles
+!.idea/misc.xml
+!.idea/modules.xml
+!.idea/runConfigurations
+
 # Editor-based HTTP Client requests
 /httpRequests/
+
 # Datasource local storage ignored files
 /dataSources/
 /dataSources.local.xml
+
+# Explicit ignore for vcs.xml (if you prefer not ignoring whole .idea/)
+.idea/vcs.xml

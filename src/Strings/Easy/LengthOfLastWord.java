@@ -1,4 +1,4 @@
-package Arrays_And_Strings;
+package Strings.Easy;
 
 public class LengthOfLastWord {
     public static void main(String[] args) {

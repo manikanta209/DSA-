@@ -1,4 +1,4 @@
-package Arrays_And_Strings;
+package Arrays.Easy;
 
 import java.util.Arrays;
 
@@ -21,9 +21,20 @@ import java.util.Arrays;
  * nums1 = [1,2,2,3,5,6]
  *
  * @param nums1 the first array with length m + n, where first m values are valid
- * @param m     number of valid elements in nums1
+ * @param m     number of valid elements in nums1z
  * @param nums2 the second array with n elements
  * @param n     number of valid elements in nums2
+ *
+ *
+ * nums1 = [1, 3, 5, _, _, _]
+ * nums2 = [2, 4, 6]
+ *
+ * Compare 5 vs 6  →  place 6  →  [1, 3, 5, _, _, 6]
+ * Compare 5 vs 4  →  place 5  →  [1, 3, 5, _, 5, 6]
+ * Compare 3 vs 4  →  place 4  →  [1, 3, 5, 4, 5, 6]
+ * Compare 3 vs 2  →  place 3  →  [1, 3, 3, 4, 5, 6]
+ * Compare 1 vs 2  →  place 2  →  [1, 2, 3, 4, 5, 6]
+ * leftover 1      →  place 1  →  [1, 2, 3, 4, 5, 6] ✅
  */
 
 
@@ -84,6 +95,19 @@ public class MergeSortedArray {
         }
 
         System.out.println(Arrays.toString(nums1));
+    }
+
+    // ------------- Another approach ---------
+    class Solution {
+        public void merge(int[] nums1, int m, int[] nums2, int n) {
+            // Step 1: Copy nums2 into nums1
+            for (int i = 0; i < n; i++) {
+                nums1[m + i] = nums2[i];
+            }
+
+            // Step 2: Sort nums1
+            Arrays.sort(nums1);
+        }
     }
 }
 
