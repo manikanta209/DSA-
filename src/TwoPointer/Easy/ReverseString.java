@@ -1,4 +1,4 @@
-package TwoPointer;
+package TwoPointer.Easy;
 
 //Two pointer approach
 public class ReverseString {
@@ -26,4 +26,11 @@ public class ReverseString {
         return s;
     }
 
+    /*
+    String original = "Hello";
+    String reversed = "";
+    for (int i = original.length() - 1; i >= 0; i--) {
+         reversed += original.charAt(i);
+    }
+    */
 }

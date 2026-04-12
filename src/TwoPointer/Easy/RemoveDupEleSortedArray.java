@@ -1,4 +1,4 @@
-package TwoPointer;
+package TwoPointer.Easy;
 
 /**
  * Given an integer array nums sorted in non-decreasing order,

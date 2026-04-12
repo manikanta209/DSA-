@@ -1,4 +1,4 @@
-package TwoPointer;
+package TwoPointer.Easy;
 
 public class MergeStringsAlternatively {
 
